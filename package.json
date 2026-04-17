@@ -1,14 +1,14 @@
 {
-  "name": "bolt",
-  "description": "An AI Agent",
+  "name": "nexus-ai",
+  "description": "A Next-Gen AI Agent",
   "private": true,
   "license": "MIT",
   "sideEffects": false,
   "type": "module",
   "version": "1.0.0",
   "author": {
-    "name": "bolt.diy team",
-    "email": "maintainers@bolt.diy"
+    "name": "Nexus AI Team",
+    "email": "hello@nexus.ai"
   },
   "scripts": {
     "deploy": "npm run build && wrangler pages deploy",

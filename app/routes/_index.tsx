@@ -6,7 +6,10 @@ import { Header } from '~/components/header/Header';
 import BackgroundRays from '~/components/ui/BackgroundRays';
 
 export const meta: MetaFunction = () => {
-  return [{ title: 'Bolt' }, { name: 'description', content: 'Talk with Bolt, an AI assistant from StackBlitz' }];
+  return [
+    { title: 'Nexus AI' },
+    { name: 'description', content: 'Experience the next-level AI assistant with Nexus AI' },
+  ];
 };
 
 export const loader = () => json({});
